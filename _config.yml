@@ -1,0 +1,18 @@
+title: "Half Past Us Privacy policy"
+description: "Public, version-controlled privacy policy for Half Past Us, maintained by Ariel Tyson."
+url: "https://arieltyson.github.io"
+baseurl: "/half-past-us-privacy"
+repository_url: "https://github.com/arieltyson/half-past-us-privacy"
+markdown: kramdown
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+exclude:
+  - README.md
+  - LICENSE
+  - SECURITY.md
+  - ACCESSIBILITY.md
+  - PRIVACY_POLICY.md
+  - DATA_MAPPING.md
